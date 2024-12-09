@@ -18,7 +18,7 @@
 ```
 
 
-* GET api/workouts/workoutId
+* GET api/workouts/:workoutId
 ```js 
 {
 
