@@ -15,7 +15,6 @@
 }
 ```
 
-
 * GET api/workouts/:workoutId
 ```js 
 {
@@ -38,11 +37,9 @@
 
 ```js
 {
- 
  id: 2,
  user: 'demo',
  focus: 'legs'
-
 }
 ```
 
@@ -73,8 +70,21 @@
 ```js 
 
 {
- id: 1,
- name: 'lat pulldowns'
+ exerciseTypes: [
+  id: 1,
+  name: 'lat pulldowns'
+ ]
+}
+
+```
+
+* GET api/exercises/types/:exerciseTypeId
+
+```js 
+
+{
+  id: 1,
+  name: 'lat pulldowns'
 }
 
 ```
@@ -174,6 +184,125 @@ DELETE api/exercises/types/:exerciseTypeId
 }
 
 ```
+
+
+Foods
+
+GET api/foodtypes
+
+```js
+
+{
+ foodtypes: [
+  id: 1,
+  name: egg
+ ]
+}
+
+```
+
+GET api/foodtypes/:foodTypeId
+
+```js
+
+{
+  id: 1,
+  name: egg
+}
+
+```
+
+GET api/amounts
+
+```js
+
+{
+ amounts: [
+  id: 1,
+  foodType: 'egg',
+  user: 'demo',
+  quantity: '6 eggs',
+  calories: 360
+ ]
+}
+
+```
+
+GET api/amounts/:amountId
+
+```js
+
+{
+  id: 1,
+  foodType: 'egg',
+  user: 'demo',
+  quantity: '6 eggs',
+  calories: 360
+}
+
+```
+
+POST api/amounts
+
+```js
+
+{
+  id: 1,
+  foodType: 'egg',
+  user: 'demo',
+  quantity: '6 eggs',
+  calories: 360
+}
+
+```
+
+POST api/foodtypes
+
+```js
+
+{
+  id: 1,
+  name: egg
+}
+
+```
+
+PUT/PATCH api/amounts/:amountId
+
+```js
+
+{
+  id: 1,
+  foodType: 'rice',
+  user: 'demo',
+  quantity: '2 cups',
+  calories: 360
+}
+
+
+DELETE api/amounts/:amountId
+
+```js 
+
+{
+'message': 'successfully deleted'
+}
+
+```
+
+DELETE api/foodtypes/:foodTypeId
+
+```js 
+
+{
+'message': 'successfully deleted'
+}
+
+```
+
+
+
+
 
 
 
