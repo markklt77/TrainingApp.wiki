@@ -5,13 +5,11 @@
 {
 
  workouts: [
-
   {
    id: 1,
    user: '',
    focus: arms
   }
-
  ]
 
 }
@@ -34,4 +32,36 @@
  ]
 
 }
+```
+
+* POST api/workouts
+
+```js
+{
+ 
+ id: 2,
+ user: 'demo',
+ focus: 'legs'
+
+}
+```
+
+* PUT/PATCH api/workouts/:workoutId
+
+```js
+{
+ 
+ id: 2,
+ user: 'demo',
+ focus: 'chest'
+
+}
+```
+
+* DELETE api/workouts/:workoutId
+
+```js 
+
+{ 'message': 'success' }
+
 ```
