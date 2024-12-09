@@ -1,0 +1,1 @@
+add picture of DB schema
