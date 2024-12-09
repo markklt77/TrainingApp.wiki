@@ -186,7 +186,7 @@ DELETE api/exercises/types/:exerciseTypeId
 ```
 
 
-Foods
+### Foods
 
 GET api/foodtypes
 
