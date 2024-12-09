@@ -59,7 +59,7 @@
 
 ```js 
 
-{ 'message': 'success' }
+{ message: 'successfully deleted' }
 
 ```
 
@@ -169,7 +169,7 @@ DELETE api/exercises/:exerciseId
 ```js 
 
 {
- 'message': 'successfully deleted'
+ message: 'successfully deleted'
 }
 
 ```
@@ -180,7 +180,7 @@ DELETE api/exercises/types/:exerciseTypeId
 ```js 
 
 {
- 'message': 'successfully deleted'
+ message: 'successfully deleted'
 }
 
 ```
@@ -285,7 +285,7 @@ DELETE api/amounts/:amountId
 ```js 
 
 {
-'message': 'successfully deleted'
+message: 'successfully deleted'
 }
 
 ```
@@ -295,13 +295,50 @@ DELETE api/foodtypes/:foodTypeId
 ```js 
 
 {
-'message': 'successfully deleted'
+message: 'successfully deleted'
 }
 
 ```
 
+### Weights
 
+GET api/weights
+```js
+{
+  weights: [
+   {
+     id: 1,
+     weight: 200,
+     user: 'demo'
+   }
+  ]
+}
+```
+GET api/weights/:weightId
+```js
+ {
+    id: 1,
+    weight: 200,
+    user: 'demo'
+ }
+```
 
+POST api/weights
+```js
+{
+   id: 1,
+   weight: 200,
+   user: 'demo'
+}
+```
+
+DELETE api/weights/:weightId
+
+```js
+{
+ message: 'successfully deleted'
+}
+```
 
 
 
